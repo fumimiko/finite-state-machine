@@ -1,6 +1,9 @@
 # dependencies (bun install)
 node_modules
 
+CLAUDE.md
+agent_docs/
+
 # output
 out
 dist

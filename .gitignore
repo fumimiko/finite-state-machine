@@ -3,6 +3,7 @@ node_modules
 
 CLAUDE.md
 agent_docs/
+.gitignore
 
 # output
 out
